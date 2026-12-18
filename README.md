@@ -15,7 +15,6 @@ Esta é uma solução para o [desafio Product preview card component do Frontend
     - [O que eu aprendi](#o-que-eu-aprendi)
     - [Desenvolvimento contínuo](#desenvolvimento-contínuo)
     - [Recursos úteis](#recursos-úteis)
-    - [Colaboração com IA](#colaboração-com-ia)
   - [Autor](#autor)
 
 ## Visão geral
@@ -107,13 +106,6 @@ Em projetos futuros quero focar em:
 - [MDN - Usando propriedades personalizadas do CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties) - Usei como base para organizar os design tokens.
 - [MDN - O elemento picture](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/picture) - Referência para trocar a imagem entre mobile e desktop, que quero aplicar nos próximos projetos.
 - [Documentação do GitHub Pages](https://docs.github.com/en/pages) - Me ajudou a configurar a publicação do site.
-
-### Colaboração com IA
-
-- **Ferramenta usada:** Claude.
-- **Como usei:** para descobrir por que o GitHub Pages estava retornando 404 logo depois de ativado, para traduzir o template do README para o português e para tirar a captura de tela do site publicado.
-- **O que funcionou bem:** o diagnóstico do 404, que apontou que o repositório estava certo e que faltava o deploy terminar, e a organização do README.
-- **O que não funcionou tão bem:** a IA não tinha acesso ao meu editor, então precisei copiar os arquivos gerados para o projeto manualmente.
 
 ## Autor
 
